@@ -1,6 +1,5 @@
 config {
-    type:"view"
+  type: "table"
 }
 
-SELECT "Test" as name,
-       "Test 2" as name2
+SELECT "dataform" as name, "GCP" as platform
